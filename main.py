@@ -7,7 +7,7 @@ entry.txt UTF-8, 1 to 200 characters, one line.
 
 import os
 
-ENTRY = 'Single, emotionally available-ish, owns three mustards, one mystery container from October, and greens I keep meaning to become.'
+ENTRY = 'Single, emotionally available-ish, owns three mustards, one mystery container from October, and aspirational greens wilting with confidence.'
 LIMIT = 200
 
 
